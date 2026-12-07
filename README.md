@@ -7,10 +7,11 @@ Each problem has its own folder under [`problems/`](problems/) with the solution
 ## Problems
 
 <!-- PROBLEMS:START -->
-**Solved:** 0 (Easy: 0, Medium: 0, Hard: 0)
+**Solved:** 1 (Easy: 1, Medium: 0, Hard: 0)
 
 | # | Title | Solution | Difficulty | Topics |
 |---:|---|---|---|---|
+| 1929 | [Concatenation of Array](problems/1929-concatenation-of-array/) | [Java](problems/1929-concatenation-of-array/Solution.java) | Easy | Array, Simulation |
 <!-- PROBLEMS:END -->
 
 ## Workflow
