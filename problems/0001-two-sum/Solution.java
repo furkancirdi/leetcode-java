@@ -8,8 +8,6 @@ class Solution {
 
         HashMap <Integer, Integer> map = new HashMap<>();
 
-        int total=0;
-
         for ( int i = 0 ; i < nums.length ; i++){
 
             int comp = target - nums[i];
