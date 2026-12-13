@@ -3,5 +3,5 @@
 *.ps1 text eol=crlf
 
 # Helper scripts should not count toward the repo language on GitHub
-*.cmd linguist-detectable=false
-*.ps1 linguist-detectable=false
+*.cmd linguist-detectable=false linguist-vendored
+*.ps1 linguist-detectable=false linguist-vendored
